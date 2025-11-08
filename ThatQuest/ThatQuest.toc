@@ -1,0 +1,8 @@
+## Interface: 70300
+## Title: That Quest?
+## Notes: Quickly check if you've completed a quest by name or ID, and insta access wowhead through questlog. ElvUI compatible.
+## Author: Reg
+## Version: 1.0.0
+## SavedVariables: ThatQuestDB
+
+ThatQuest.lua
