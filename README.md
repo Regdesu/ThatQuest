@@ -11,7 +11,7 @@
 ## 🧭 Overview
 
 Tired of wondering “did I already do that quest?”  
-This addon provides a simple interface to instantly check your quest completion status — no need to dig through your quest log or Wowhead comments.
+This addon provides a simple interface to instantly check your quest completion status.
 
 ---
 
@@ -27,9 +27,6 @@ This addon provides a simple interface to instantly check your quest completion 
   - Left-click → toggle the main UI  
   - Shift + drag → move anywhere on screen  
   - Tooltip reminders are included for clarity  
-
-- 💄 **ElvUI Skin Support**  
-  If you use ElvUI (v10.74 or similar), the addon will automatically apply ElvUI’s modern dark skin to the main window.
 
 ---
 
